@@ -1,1 +1,1 @@
-Welcome to the snek wiki!
+# Welcome to the snek wiki!
