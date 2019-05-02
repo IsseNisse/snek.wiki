@@ -3,4 +3,5 @@
 **1:a lektion:**
 Fick figuren att röra sig hela tiden
 
-**Resten av lektionerna gjorde jag ingen loggbok eftersom jag fokuserade på att göra spelet istället**
+**Resten av lektionerna**
+Gjorde jag ingen loggbok eftersom jag fokuserade på att göra spelet istället
